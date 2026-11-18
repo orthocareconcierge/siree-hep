@@ -406,13 +406,13 @@ body {
 
     <div id="today-tab">
       <!-- DAILY SECTION -->
-      <div class="section-label">Daily &mdash; Complete All</div>
+      <div class="section-label">Daily, Complete All</div>
       <div class="card card-gold intro-card"><p id="daily-intro"></p></div>
       <div class="prog-pill" id="daily-progress">0 of 0 done today</div>
       <div id="daily-list"></div>
 
       <!-- ROTATION SECTION -->
-      <div class="section-label" style="margin-top:28px;">Rotation &mdash; Pick 3 to 4 Per Day</div>
+      <div class="section-label" style="margin-top:28px;">Rotation, Pick 3 to 4 Per Day</div>
       <div class="card card-gold intro-card"><p id="pool-intro"></p></div>
       <div class="prog-pill" id="pool-progress" onclick="poolProgressTap()">0 of 0 this rotation</div>
       <div id="pool-list"></div>
@@ -453,7 +453,7 @@ body {
   </div>
   <div class="page-content">
     <div class="section-label">Stop Immediately If</div>
-    <div class="precaution-card"><h4>Red Flags &mdash; Stop And Contact Kelly</h4><ul id="redflags-list"></ul></div>
+    <div class="precaution-card"><h4>Red Flags, Stop And Contact Kelly</h4><ul id="redflags-list"></ul></div>
     <div id="restrictions-list"></div>
     <div class="section-label">Pain During Exercise</div>
     <div class="card">
@@ -476,7 +476,7 @@ body {
   <div class="page-content">
     <div id="report-chrome">
       <div class="card card-gold intro-card">
-        <p>This is your progress log. To send it to Kelly: tap <b>Save As PDF</b> below. The print screen opens &mdash; on iPhone, tap the <b>Share</b> icon, then send the PDF to Kelly however you like (Messages or Mail).</p>
+        <p>This is your progress log. To send it to Kelly: tap <b>Save As PDF</b> below. The print screen opens, on iPhone, tap the <b>Share</b> icon, then send the PDF to Kelly however you like (Messages or Mail).</p>
       </div>
       <button class="export-btn" onclick="window.print()">&#128424; Save As PDF</button>
     </div>
@@ -524,7 +524,7 @@ const dailyExercises = [
   { name: 'Thoracic Extension over Foam Roller', rx: '8 to 10 reps · 2 to 3 levels', log: false, video: 'thoracic-extension.mp4',
     cues: ['Lie on your back with a foam roller across your upper back, running side to side, knees bent and feet flat.', 'Support your head with your hands and keep your elbows in toward each other.', 'Gently arch back over the roller, letting your upper back extend, then come back up.', 'Keep your ribs down and do not arch from your low back. The movement comes from the upper and mid back.', 'Move the roller to a slightly different level of your upper back and repeat.'] },
   { name: 'Half-Kneeling Hip Flexor Stretch', rx: '30 sec hold · 3 reps · each side', log: false, video: 'kneeling-hip-flexor-stretch.mp4',
-    cues: ['Kneel on the leg you want to stretch, with a pad under that knee and your other foot flat in front at 90 degrees.', 'Tuck your pelvis under and squeeze the glute on the kneeling side.', 'Staying tall, gently shift your weight forward until you feel a stretch across the front of the hip and thigh.', 'Do not arch your low back. The stretch comes from the pelvic tuck, not from leaning back.'] },
+    cues: ['Kneel on the leg you want to stretch, with a pad under that knee and your other foot flat in front at 90 degrees.', 'Tuck your pelvis under and squeeze the glute on the kneeling side.', 'Staying tall, gently shift your weight forward until you feel a stretch across the front of the hip and thigh.', 'Do not arch your low back. The stretch comes from the pelvic tuck, not from leaning back.', 'For a deeper stretch, once you feel it at the front of the hip, rotate your trunk toward the front leg and reach your same-side arm up and over, keeping the pelvis tucked.'] },
   { name: "World's Greatest Stretch", rx: '4 to 5 reps · each side', log: false, video: '',
     cues: ['Step forward into a long lunge and drop your back knee toward the floor.', 'Bring the same-side hand down to the floor inside your front foot, and reach the other elbow down toward your front ankle.', 'Then rotate that same arm up toward the ceiling, following your hand with your eyes, opening through your chest and mid back.', 'Return and switch sides. Move slowly and smoothly.'] }
 ];
@@ -541,7 +541,17 @@ const poolExercises = [
   { name: 'Kickstand RDL (with IR Focus)', rx: '8 to 10 reps · 2 sets · each side', log: false, video: 'prop-sl-rdl-with-ir-focus.mp4',
     cues: ['Stand on one leg with the other foot just behind as a light kickstand, most of your weight on the front leg.', 'Hold a weight in your hands and hinge your hips straight back, lowering the weight along your front leg with a flat back.', 'As you hinge back, let your standing hip rotate gently inward (the hip rolls slightly in), then control it as you drive your hips forward to stand tall and squeeze the glute. That controlled internal rotation is the focus of this one.', 'Keep that front knee pointing straight ahead, not caving in, and keep the kickstand foot light, just for balance.'] },
   { name: 'Goblet Squat with Band at Knees', rx: '8 to 12 reps · 2 to 3 sets', log: false, video: 'goblet-squat.mp4',
-    cues: ['Loop a mini-band just above your knees and hold a dumbbell or kettlebell at your chest.', 'Sit your hips down between your knees, keeping your chest tall, and drive up through your heels.', 'The whole time, push your knees OUT against the band so they track over your toes. Do not let them cave in, this is the main point of this one.', 'Control the way down and stand tall at the top.'] }
+    cues: ['Loop a mini-band just above your knees and hold a dumbbell or kettlebell at your chest.', 'Sit your hips down between your knees, keeping your chest tall, and drive up through your heels.', 'The whole time, push your knees OUT against the band so they track over your toes. Do not let them cave in, this is the main point of this one.', 'Control the way down and stand tall at the top.'] },
+  { name: 'Standing Clams', rx: '12 reps per side · 2 sets', log: false, video: 'standing-clam.mp4',
+    cues: ['Place a looped resistance band just above your knees.', 'Stand with feet shoulder-width apart, knees slightly bent into a squat position.', 'Hinge forward at the hips and stick your bottom back, tuck the pelvis under.', 'Keep one foot planted and rotate one knee outward like a clamshell.', 'Focus on the outside hip doing the work. Keep your pelvis level.', 'Return slowly with control. Switch sides.'] },
+  { name: 'Single Leg Sit to Stand with Toe Prop', rx: '8 to 10 reps per side · 2 sets', log: false, video: 'sl-sit-to-stand.mp4',
+    cues: ['Sit on the edge of a sturdy chair with your working foot flat and most of your weight on it, and the other foot off the floor.', 'Cross your arms on your chest, lean your chest forward, and drive up to stand through the working leg.', 'Do not push off with your hands. Lower slowly and with control back to the seat.', 'If it is too hard, rest the toe of your other foot lightly on the floor in front of the loaded foot for a little help, keeping the weight in your working leg.', 'Complete all reps on one side, then switch.'] },
+  { name: 'Modified Copenhagen', rx: '5 to 8 reps · 2 sets · each side', log: false, video: '',
+    cues: ['Lie on your side with your top leg resting on a bench or chair, supported at the knee, not the ankle.', 'Push up into a side plank, lifting your hips so your body forms a straight line, supported on your top leg and your forearm.', 'Keep your bottom knee down on the floor. Do not lift the bottom leg.', 'Hold briefly at the top, then lower with control. Switch sides.'] },
+  { name: 'Single Leg BOSU Balance', rx: '30 sec hold · 3 reps per side · each way', log: false, video: 'bosu-sl-balance.mp4',
+    cues: ['Stand on one leg in the center of a BOSU, holding a counter with your fingertips to get set.', 'Blue dome (round) side up challenges your ankle: balance on the soft dome, foot arch lifted, knee over your second toe, pelvis level.', 'Black flat side up challenges your hip: flip the BOSU over and balance on the flat platform.', 'Ease off the support as you feel steady. Keep the ankle quiet and do not let it roll. Switch legs.'] },
+  { name: 'Ankle Taps on BOSU (Flat Side)', rx: '10 taps each direction · 2 sets · each leg', log: false, video: '',
+    cues: ['Set the BOSU black flat platform side up and stand on it on one leg, holding a counter with your fingertips if you need it.', 'Let your other foot just hang in the air, off the ground, the whole time.', 'Using the foot on the BOSU, tip the platform and tap its rim down to the floor: forward, backward, and side to side.', 'Control the tilt from your ankle and keep your balance over the standing leg. Move slowly and tap softly.', 'Switch legs.'] }
 ];
 
 // --- GOALS -----------------------------------------------------------
@@ -681,7 +691,7 @@ function exerciseCard(section, idx, ex) {
 }
 function renderLogBlock(section, idx, sets) {
   return `<div class="log-section">
-    <h5>Log Sets &mdash; Reps &amp; Load</h5>
+    <h5>Log Sets, Reps &amp; Load</h5>
     <div class="log-col-headers"><span></span><span>Reps</span><span>Load</span></div>
     <div id="sets-${section}-${idx}">${sets.map((s, si) => renderSetRow(section, idx, si, s)).join('')}</div>
     <button class="add-set-btn" onclick="addSet('${section}',${idx})">+ Add Set</button>
@@ -986,7 +996,7 @@ function renderReport() {
   }
   const logs = buildReportLogs();
   if (logs) h += `<div class="rep-h">Exercise Logs</div>` + logs;
-  h += `<div class="rep-foot">OrthoCare Concierge LLC &mdash; Kelly Davis<br>Proprietary &amp; Confidential</div>`;
+  h += `<div class="rep-foot">OrthoCare Concierge LLC, Kelly Davis<br>Proprietary &amp; Confidential</div>`;
   document.getElementById('print-area').innerHTML = h;
 }
 function buildReportLogs() {
