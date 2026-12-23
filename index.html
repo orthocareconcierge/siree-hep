@@ -191,6 +191,8 @@ body {
 
 /* video slot: appears only when an exercise has a video filename set */
 .exercise-video { margin: 12px auto 0; border-radius: var(--radius-sm); overflow: hidden; background: #000; max-width: 280px; }
+.exercise-img { margin: 12px auto 0; border-radius: var(--radius-sm); overflow: hidden; background: #fff; max-width: 280px; padding: 6px; }
+.exercise-img img { width: 100%; display: block; border-radius: 6px; }
 .exercise-video video { width: 100%; max-height: 70vh; display: block; }
 
 .cue-box { background: var(--dark); border-radius: var(--radius-sm); padding: 11px; margin-top: 12px; }
@@ -521,12 +523,12 @@ const dailyExercises = [
     cues: ['This one lines your pelvis up before everything else, so do it first.', 'Option 1 (with a stick): lie on your back with your feet in tabletop, hips and knees at 90/90. Weave a stick between your legs so one leg rests on top of it and the other sits behind it, then hold either end. Press the top leg up into the stick and the bottom leg down into it, as if trying to break the stick, without letting your legs move.', 'Option 2 (no stick): place one hand on the FRONT of one knee and your other hand BEHIND the opposite thigh, and push your legs in opposite directions against your hands.', 'Keep your low back flat and hold a steady, comfortable effort. Switch sides and repeat.'] },
   { name: 'Posture Openers', rx: '5 sec holds · 5 reps · a few times a day', log: false, video: 'posture-openers.mp4',
     cues: ['Stand tall with your arms relaxed by your sides.', 'Rotate your palms outward so they face forward.', 'Squeeze your shoulder blades back and down, then hold for 5 seconds.'] },
-  { name: 'Thoracic Extension over Foam Roller', rx: '8 to 10 reps · 2 to 3 levels', log: false, video: 'thoracic-extension.mp4',
-    cues: ['Lie on your back with a foam roller across your upper back, running side to side, knees bent and feet flat.', 'Support your head with your hands and keep your elbows in toward each other.', 'Gently arch back over the roller, letting your upper back extend, then come back up.', 'Keep your ribs down and do not arch from your low back. The movement comes from the upper and mid back.', 'Move the roller to a slightly different level of your upper back and repeat.'] },
+  { name: 'Mid Back Stretch (Bend Backwards over Chair or Foam Roller on Ground)', rx: '8 to 10 reps · 2 to 3 levels', log: false, video: 'thoracic-extension.mp4',
+    cues: ['Lie on your back with a foam roller across your upper back, running side to side, knees bent and feet flat.', 'Support your head with your hands and keep your elbows in toward each other.', 'Gently arch back over the roller, letting your upper back extend, then come back up.', 'Keep your ribs down and do not arch from your low back. The movement comes from the upper and mid back.', 'Move the roller to a slightly different level of your upper back and repeat.', 'Option, over a chair: sit in a chair and gently bend backwards over the top of the chair back, letting your mid back extend.'] },
   { name: 'Half-Kneeling Hip Flexor Stretch', rx: '30 sec hold · 3 reps · each side', log: false, video: 'kneeling-hip-flexor-stretch.mp4',
     cues: ['Kneel on the leg you want to stretch, with a pad under that knee and your other foot flat in front at 90 degrees.', 'Tuck your pelvis under and squeeze the glute on the kneeling side.', 'Staying tall, gently shift your weight forward until you feel a stretch across the front of the hip and thigh.', 'Do not arch your low back. The stretch comes from the pelvic tuck, not from leaning back.', 'For a deeper stretch, once you feel it at the front of the hip, rotate your trunk toward the front leg and reach your same-side arm up and over, keeping the pelvis tucked.'] },
-  { name: "World's Greatest Stretch", rx: '4 to 5 reps · each side', log: false, video: '',
-    cues: ['Step forward into a long lunge and drop your back knee toward the floor.', 'Bring the same-side hand down to the floor inside your front foot, and reach the other elbow down toward your front ankle.', 'Then rotate that same arm up toward the ceiling, following your hand with your eyes, opening through your chest and mid back.', 'Return and switch sides. Move slowly and smoothly.'] }
+  { name: "World's Greatest Stretch", rx: '4 to 5 reps · each side', log: false, video: '', img: 'worlds-greatest.png',
+    cues: ['Step forward into a long lunge and drop your back knee toward the floor.', 'Plant the hand that is on the same side as your BACK leg onto the floor, on the inside of your front foot.', 'Reach your other arm up and rotate it toward the ceiling, opening through your chest and mid back, following your hand with your eyes.', 'Return and switch sides. Move slowly and smoothly.'] }
 ];
 
 // --- ROTATION SECTION ------------------------------------------------
@@ -534,14 +536,14 @@ const poolIntro = 'Your strength work. Rotate through these and nail the form on
 const poolExercises = [
   { name: 'Clams with Band', rx: '12 to 15 reps · 2 sets · each side', log: false, video: 'sidelying-clam.mp4',
     cues: ['Loop a band just above your knees and lie on your side with your hips and knees bent, heels together.', 'Keeping your heels touching, lift your top knee against the band like a clam opening, without rolling your top hip back.', 'Feel it in the side and back of your hip, then lower with control.'] },
-  { name: 'Sidelying Hip Abduction (No Band)', rx: '10 to 12 reps · 2 sets · each side', log: false, video: 'sidelying-leg-lift.mp4',
+  { name: 'Sidelying Leg Lifts', rx: '10 to 12 reps · 2 sets · each side', log: false, video: 'sidelying-leg-lift.mp4',
     cues: ['Lie on your side with your bottom leg bent and your top leg straight, hips stacked.', 'It helps to lie with your back against a couch or a wall and use that as a guide, so you keep your body in line and do not let your hip roll back.', 'Lift your top leg straight up toward the ceiling, leading with the heel.', 'Keep your toes pointing forward (not up) and do not let your hip roll back.', 'Lower slowly with control. You should feel this on the outside of your hip.'] },
   { name: 'Resisted Side Stepping', rx: '10 steps each way · 2 to 3 sets', log: false, video: 'side-stepping.mp4',
     cues: ['Place a resistance band just above your knees, or around your ankles depending on tolerance.', 'Sink into a quarter squat with chest up, hinged slightly forward at the waist and pelvis tucked under.', 'Slowly step to the side with gentle footfalls, leading with your heel and keeping tension on the band the whole time.', 'Take 10 steps one direction, then 10 back. Do not let the band go slack or let your knees cave in.'] },
-  { name: 'Kickstand RDL (with IR Focus)', rx: '8 to 10 reps · 2 sets · each side', log: false, video: 'prop-sl-rdl-with-ir-focus.mp4',
-    cues: ['Stand on one leg with the other foot just behind as a light kickstand, most of your weight on the front leg.', 'Hold a weight in your hands and hinge your hips straight back, lowering the weight along your front leg with a flat back.', 'As you hinge back, let your standing hip rotate gently inward (the hip rolls slightly in), then control it as you drive your hips forward to stand tall and squeeze the glute. That controlled internal rotation is the focus of this one.', 'Keep that front knee pointing straight ahead, not caving in, and keep the kickstand foot light, just for balance.'] },
   { name: 'Goblet Squat with Band at Knees', rx: '8 to 12 reps · 2 to 3 sets', log: false, video: 'goblet-squat.mp4',
     cues: ['Loop a mini-band just above your knees and hold a dumbbell or kettlebell at your chest.', 'Sit your hips down between your knees, keeping your chest tall, and drive up through your heels.', 'The whole time, push your knees OUT against the band so they track over your toes. Do not let them cave in, this is the main point of this one.', 'Control the way down and stand tall at the top.'] },
+  { name: 'Kickstand RDL (with IR Focus)', rx: '8 to 10 reps · 2 sets · each side', log: false, video: 'prop-sl-rdl-with-ir-focus.mp4',
+    cues: ['Stand on one leg with the other foot just behind as a light kickstand, most of your weight on the front leg.', 'Hold a weight in your hands and hinge your hips straight back, lowering the weight along your front leg with a flat back.', 'As you hinge back, let your standing hip rotate gently inward (the hip rolls slightly in), then control it as you drive your hips forward to stand tall and squeeze the glute. That controlled internal rotation is the focus of this one.', 'Keep that front knee pointing straight ahead, not caving in, and keep the kickstand foot light, just for balance.'] },
   { name: 'Standing Clams', rx: '12 reps per side · 2 sets', log: false, video: 'standing-clam.mp4',
     cues: ['Place a looped resistance band just above your knees.', 'Stand with feet shoulder-width apart, knees slightly bent into a squat position.', 'Hinge forward at the hips and stick your bottom back, tuck the pelvis under.', 'Keep one foot planted and rotate one knee outward like a clamshell.', 'Focus on the outside hip doing the work. Keep your pelvis level.', 'Return slowly with control. Switch sides.'] },
   { name: 'Single Leg Sit to Stand with Toe Prop', rx: '8 to 10 reps per side · 2 sets', log: false, video: 'sl-sit-to-stand.mp4',
@@ -682,7 +684,7 @@ function exerciseCard(section, idx, ex) {
       <span class="exercise-chevron" onclick="toggleExercise('${cid}')">&#9660;</span>
     </div>
     <div class="exercise-body">
-      ${ex.video ? `<div class="exercise-video"><video src="${ex.video}?v=2" autoplay muted loop playsinline preload="metadata"></video></div>` : ''}
+      ${ex.video ? `<div class="exercise-video"><video src="${ex.video}?v=2" autoplay muted loop playsinline preload="metadata"></video></div>` : (ex.img ? `<div class="exercise-img"><img src="${ex.img}" alt="${ex.name}"></div>` : '')}
       <div class="cue-box"><h5>Coaching Cues</h5><ul>${ex.cues.map(c => `<li>${c}</li>`).join('')}</ul></div>
       ${ex.log ? renderLogBlock(section, idx, sets) : ''}
       <textarea class="notes-input" placeholder="Notes on this exercise..." onchange="saveExNotes('${section}',${idx},this.value)">${notes}</textarea>
